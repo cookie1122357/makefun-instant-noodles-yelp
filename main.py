@@ -4,8 +4,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Two stars: he boiled me at 2 a.m. for the third night running, "
-    "ate me over the sink, and still told his mum he's 'cooking more'."
+    "1 star: third packet this week, boiled at 2 a.m., eaten over the "
+    "sink in the dark - he calls this 'meal prep' and wonders why the "
+    "assignment due at nine is still unwritten."
 )
 LIMIT = 199
 
